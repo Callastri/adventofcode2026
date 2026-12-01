@@ -1,0 +1,10 @@
+# Advent of Code: do not share puzzle text or inputs publicly
+**/input.txt
+**/challenge.md
+**/testinput.txt
+
+
+# Python
+__pycache__/
+*.pyc
+.venv/
