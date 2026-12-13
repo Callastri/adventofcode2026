@@ -2,10 +2,9 @@ def read_file():
     with open("input.txt", "r") as file:
         return file.read().strip()
 
-
 def part1(text):
     pattern = ["r", "o", "y", "g", "b", "v"]
-    current_letter = "r"          # startpun
+    current_letter = "r"          # startpunt
     count = 0
 
     for letter in text:
@@ -17,7 +16,16 @@ def part1(text):
         current_letter = letter     #terug starten op nieuwe letter
     return count
 
-print(part1(read_file()))
 
-def part2():
-    return None
+def part2(text):
+    volgorde = ["r", "v", "b", "g", "y", "o"]
+    new_text = ""
+    for letter in volgorde:
+        new_text += letter * text.count(letter)
+    return new_text
+
+tekst = read_file()
+
+print(f"Part 1: {part1(tekst)}")
+print(f"Part 2: {part1(part2(tekst))}")
+
